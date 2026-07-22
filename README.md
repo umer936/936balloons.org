@@ -1,19 +1,46 @@
-# 936 Balloons - Inflatable Moon Landing Page
-
-A small, modern static website announcing that 936 Balloons is now making inflatables.
-
-## Included
-
-- `index.html`
-- `styles.css`
-- `script.js`
-
-## Run locally
-
-Use any static server. Example with Python:
-
+# 936 Balloons - Mission: Steal the Moon
+A whimsical, colorful website about one space scientists absurdly ambitious plan to build a 200-inch inflatable moon for the Christmas lights show.
+## The Story
+I work on space science. Ive seen 200-inch balloons. So naturally, I decided to make a giant inflatable moon for our work Christmas lights show. Starting in July 2026, Im prototyping with a tiny 20-inch moon, testing every material and method imaginable, then scaling up to the full 200-inch beast by December.
+Everyone says this sounds like Despicable Me. Theyre right. Im embracing it.
+## Whats Inside
+- **I''M GOING TO STEAL THE MOON** hero section (with Despicable Me energy)
+- **Mission Briefing** explaining the target, occasion, scientist, and inspiration
+- **The Heist Timeline** showing the real July-December build plan
+  - Phase 1: Build 20-inch prototype
+  - Phase 2: Test ALL the materials (nylon, vinyl, ripstop, etc)
+  - Phase 3: Deploy the 200-inch moon
+- **Lab Notes & Chaos** - Interactive notes about failed tests, escaped moons, and cats attacking prototypes
+- **Heist Statistics** - Live counters for prototypes built, glorious failures, materials tested, and days until Christmas
+- **Future Heists** - Maybe creatures, tunnels, or other inflatables next?
+## Interactive Features
+- **Clickable floating moon** that changes faces and shoots confetti
+- **Animated star field** twinkling in the background
+- **Lab notes** that explode with confetti when clicked
+- **Stats** that animate when they update
+- **Villain Level badge** that upgrades as you click the moon
+- **Random confetti bursts** every few seconds
+- **Hover effects** on all cards (sometimes with bonus confetti)
+- **Konami code easter egg** (↑↑↓↓←→←→BA) for MOON MASTER mode
+- **Real Christmas countdown** showing days until deployment
+## The Vibe
+Maximally colorful. Whimsical. Over-the-top. Villain energy mixed with space science. Think Despicable Me meets NASA meets too much caffeine. Bright purples, pinks, oranges, yellows, cyans, and limes everywhere. Gradient text. Glowing borders. Floating moon. Animated stars. Confetti physics. Its possibly too much. Thats the point.
+## Run It
+Use any static server:
 ```bash
 python -m http.server 8080
 ```
-
-Then open `http://localhost:8080`.
+Open `http://localhost:8080` and start clicking things. Especially the moon.
+## Tech
+- Zero dependencies
+- Pure HTML, CSS, JavaScript
+- Custom confetti physics engine
+- Animated star field
+- Interactive stat tracking
+- Real-time Christmas countdown
+- Konami code support
+## Files
+- `index.html` - The moon heist story
+- `styles.css` - Maximum color chaos
+- `script.js` - Confetti, stars, and whimsy
+🌕 Built by a space scientist with an absurd dream and too much confidence 🌕

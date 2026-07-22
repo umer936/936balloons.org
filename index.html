@@ -3,70 +3,164 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>936 Balloons - Inflatable Builds</title>
-    <meta
-      name="description"
-      content="936 Balloons is now building custom inflatables. First project: a 200-inch inflatable moon, prototyped with a 20-inch model in July 2026."
-    />
+    <title>936 Balloons - Mission: Steal the Moon</title>
+    <meta name="description" content="One space scientists absurdly ambitious plan to make a 200-inch inflatable moon for the Christmas lights show" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="noise" aria-hidden="true"></div>
-
+    <div class="stars" id="stars"></div>
+    <div class="floating-moon" id="floatingMoon">🌕</div>
+    <div class="villain-badge">
+      <span class="badge-text">VILLAIN LEVEL: ASPIRING</span>
+    </div>
     <header class="hero">
-      <p class="eyebrow">New Direction</p>
-      <h1>936 Balloons is building inflatables.</h1>
-      <p class="lede">
-        We're launching with an ambitious first build: a <strong>200-inch inflatable moon</strong>.
-      </p>
-      <button class="cta" type="button" id="scrollToTimeline">See the Plan</button>
+      <h1 class="glowing-title">
+        <span class="title-line">IM GOING TO</span>
+        <span class="title-line huge">STEAL THE MOON</span>
+      </h1>
+      <p class="subtitle">(with inflatables, for the Christmas lights show)</p>
+      <div class="announcement">
+        <div class="announcement-icon">🎈</div>
+        <div class="announcement-content">
+          <strong>THE PLAN:</strong> Build a 200-inch inflatable moon by December.
+          <br />
+          <strong>THE PROBLEM:</strong> Ive never made an inflatable before.
+          <br />
+          <strong>THE SOLUTION:</strong> Start with a tiny 20-inch moon in July and test literally everything.
+        </div>
+      </div>
     </header>
-
-    <main>
-      <section class="card" id="timeline" aria-labelledby="timeline-title">
-        <h2 id="timeline-title">Project Timeline</h2>
-        <div class="milestones">
-          <article>
-            <h3>July 2026 Start</h3>
-            <p>Before scaling up, the first phase is a precise <strong>20-inch moon prototype</strong>.</p>
-          </article>
-          <article>
-            <h3>Material Trials</h3>
-            <p>Testing multiple fabrics, sealants, and inflation methods to find the most reliable combination.</p>
-          </article>
-          <article>
-            <h3>Scale to 200 in</h3>
-            <p>Apply the best-performing build process to the full-size moon with cleaner seams and stronger structure.</p>
-          </article>
+    <section class="mission-briefing">
+      <h2>🎯 MISSION BRIEFING</h2>
+      <div class="briefing-grid">
+        <div class="briefing-card">
+          <div class="card-icon">🌙</div>
+          <h3>The Target</h3>
+          <p>One giant inflatable moon. 200 inches of glorious sphere. Visible from space (probably).</p>
         </div>
-      </section>
-
-      <section class="card stats" aria-label="Project sizes and status">
-        <div>
-          <p class="label">Prototype</p>
-          <p class="value">20 in</p>
+        <div class="briefing-card">
+          <div class="card-icon">🎄</div>
+          <h3>The Occasion</h3>
+          <p>Christmas lights show at work. Because nothing says "festive" like STEALING THE MOON.</p>
         </div>
-        <div>
-          <p class="label">Final Goal</p>
-          <p class="value">200 in</p>
+        <div class="briefing-card">
+          <div class="card-icon">🔬</div>
+          <h3>The Scientist</h3>
+          <p>I work on space science. Ive seen 200-inch balloons. I know this is possible (maybe).</p>
         </div>
-        <div>
-          <p class="label">Kickoff</p>
-          <p class="value">Jul 2026</p>
+        <div class="briefing-card">
+          <div class="card-icon">🎬</div>
+          <h3>The Inspiration</h3>
+          <p>Everyone says this sounds like Despicable Me. Theyre not wrong. Im embracing it.</p>
         </div>
-      </section>
-    </main>
-
+      </div>
+    </section>
+    <section class="timeline">
+      <h2>📅 THE HEIST TIMELINE</h2>
+      <div class="timeline-track">
+        <div class="timeline-node phase-1">
+          <div class="node-number">01</div>
+          <div class="node-content">
+            <h3>July: Baby Moon</h3>
+            <p>Build a 20-inch prototype. Learn what "seam" means. Cry a little. Iterate.</p>
+            <div class="progress-dots">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-node phase-2">
+          <div class="node-number">02</div>
+          <div class="node-content">
+            <h3>Aug-Nov: TESTING EVERYTHING</h3>
+            <p>Try every fabric. Test every adhesive. Break things. Fix things. Repeat 47 times.</p>
+            <div class="material-badges">
+              <span class="badge">nylon</span>
+              <span class="badge">vinyl</span>
+              <span class="badge">ripstop</span>
+              <span class="badge">???</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-node phase-3">
+          <div class="node-number">03</div>
+          <div class="node-content">
+            <h3>December: MOONRISE</h3>
+            <p>Deploy the 200-inch beast. Lights. Camera. Inflatable moon. Victory dance.</p>
+            <div class="success-indicator">
+              <span class="emoji">🎉</span>
+              <span class="emoji">🌕</span>
+              <span class="emoji">✨</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="lab-notes">
+      <h2>🧪 LAB NOTES & CHAOS</h2>
+      <div class="notes-grid" id="labNotes"></div>
+      <button class="add-note-btn" id="addNoteBtn">+ ADD DISCOVERY</button>
+    </section>
+    <section class="stats-dashboard">
+      <h2>📊 HEIST STATISTICS</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value" id="prototypes">0</div>
+          <div class="stat-label">Prototypes Built</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="failures">0</div>
+          <div class="stat-label">Glorious Failures</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="materials">0</div>
+          <div class="stat-label">Materials Tested</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="daysLeft">162</div>
+          <div class="stat-label">Days Until Christmas</div>
+        </div>
+      </div>
+    </section>
+    <section class="future-heists">
+      <h2>🚀 FUTURE HEISTS?</h2>
+      <p class="future-intro">If this works, why stop at the moon?</p>
+      <div class="heist-ideas">
+        <div class="heist-card" onclick="this.classList.toggle('flipped')">
+          <div class="heist-front">
+            <div class="heist-icon">🦑</div>
+            <h3>Giant Inflatable Creatures</h3>
+          </div>
+        </div>
+        <div class="heist-card" onclick="this.classList.toggle('flipped')">
+          <div class="heist-front">
+            <div class="heist-icon">🌊</div>
+            <h3>Walk-Through Tunnel</h3>
+          </div>
+        </div>
+        <div class="heist-card" onclick="this.classList.toggle('flipped')">
+          <div class="heist-front">
+            <div class="heist-icon">🎪</div>
+            <h3>Inflatable Architecture</h3>
+          </div>
+        </div>
+        <div class="heist-card" onclick="this.classList.toggle('flipped')">
+          <div class="heist-front">
+            <div class="heist-icon">🎈</div>
+            <h3>Whatever Comes Next</h3>
+          </div>
+        </div>
+      </div>
+    </section>
     <footer>
-      <p>Built by 936 Balloons. More inflatable projects coming soon.</p>
+      <p>Built by a space scientist with an absurd dream and too much confidence.</p>
+      <p class="footer-tagline">🌕 936 Balloons • July 2026 • The Moon Heist Begins 🌕</p>
     </footer>
-
+    <div class="confetti-layer" id="confettiLayer"></div>
     <script src="script.js"></script>
   </body>
 </html>
