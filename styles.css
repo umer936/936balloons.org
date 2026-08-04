@@ -21,6 +21,19 @@ body {
   overflow-x: hidden;
   position: relative;
   min-height: 100vh;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.glowing-title,
+.title-line,
+.subtitle,
+.villain-badge,
+.briefing-card,
+.timeline-node,
+.stat-card,
+.heist-card {
+  -webkit-user-select: none;
+  user-select: none;
 }
 .stars {
   position: fixed;

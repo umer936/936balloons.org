@@ -1,9 +1,9 @@
 # 936 Balloons - Mission: Steal the Moon
-A whimsical, colorful website about one space scientists absurdly ambitious plan to build a 200-inch inflatable moon for the Christmas lights show.
+A whimsical, colorful website about one engineer's absurdly ambitious plan to build a 200-inch inflatable moon for the Christmas lights show.
 ## The Story
-I work on space science. Ive seen 200-inch balloons. So naturally, I decided to make a giant inflatable moon for our work Christmas lights show. Starting in July 2026, Im prototyping with a tiny 20-inch moon, testing every material and method imaginable, then scaling up to the full 200-inch beast by December.
-Everyone says this sounds like Despicable Me. Theyre right. Im embracing it.
-## Whats Inside
+I work on space science. I've seen balloons/inflatables. So naturally, I decided to make a giant inflatable moon for our work Christmas lights show. Starting in July 2026, I'm prototyping with a tiny 20-inch moon, testing every material and method imaginable, then scaling up to the full 200-inch beast by December.
+Everyone says this sounds like Despicable Me. They're right. I'm embracing it.
+## What's Inside
 - **I''M GOING TO STEAL THE MOON** hero section (with Despicable Me energy)
 - **Mission Briefing** explaining the target, occasion, scientist, and inspiration
 - **The Heist Timeline** showing the real July-December build plan
@@ -43,4 +43,4 @@ Open `http://localhost:8080` and start clicking things. Especially the moon.
 - `index.html` - The moon heist story
 - `styles.css` - Maximum color chaos
 - `script.js` - Confetti, stars, and whimsy
-🌕 Built by a space scientist with an absurd dream and too much confidence 🌕
+🌕 Built by an engineer working in space science with an absurd dream and too much confidence 🌕
