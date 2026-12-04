@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>936 Balloons - Mission: Steal the Moon</title>
-    <meta name="description" content="One engineers absurdly ambitious plan to make a 200-inch inflatable moon for the Christmas lights show" />
+    <meta name="description" content="Follow the build of a 200-inch inflatable moon, from prototype experiments to reflective projector tests." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
@@ -101,10 +101,97 @@
         </div>
       </div>
     </section>
+    <section class="projector-update" id="december-update">
+      <p class="update-kicker">FIELD NOTES · DECEMBER 2, 2026</p>
+      <h2>🪞 REFLECTIVE MOON TEST</h2>
+      <p class="update-intro">
+        Could reflective material make the moon brighter when we project onto it? The first test looks promising from the front, but the viewing angle still matters.
+      </p>
+      <div class="update-results">
+        <article class="result-card">
+          <span class="result-label">THE GOOD</span>
+          <p>The image looks strong head-on and holds up at some moderate angles.</p>
+        </article>
+        <article class="result-card">
+          <span class="result-label">THE CATCH</span>
+          <p>From the side, the reflective material does not improve the image as much as hoped.</p>
+        </article>
+        <article class="result-card">
+          <span class="result-label">WHAT'S NEXT</span>
+          <p>Try a much larger setup and compare affordable projectors before choosing a final approach.</p>
+        </article>
+      </div>
+      <p class="test-method">
+        The comparison included a bare wall (1), reflective material with the projector facing its front (2) and back (3), and white vinyl (4). Tests also compared projection distances of 15 and 20 feet.
+      </p>
+      <div class="photo-gallery" aria-label="Reflective material projector test photos">
+        <figure class="test-photo">
+          <a href="assets/moon-tests/Moon/20261202_194843.jpg" target="_blank" rel="noopener">
+            <img src="assets/moon-tests/Moon/20261202_194843.jpg" alt="Moon projection on a test material and the wall behind it" loading="lazy" decoding="async" />
+          </a>
+          <figcaption>Moon projection test</figcaption>
+        </figure>
+        <figure class="test-photo">
+          <a href="assets/moon-tests/Moon/20261202_195227.jpg" target="_blank" rel="noopener">
+            <img src="assets/moon-tests/Moon/20261202_195227.jpg" alt="Projected moon and material samples viewed from an angle" loading="lazy" decoding="async" />
+          </a>
+          <figcaption>Checking the side view</figcaption>
+        </figure>
+        <figure class="test-photo">
+          <a href="assets/moon-tests/Moon/20261202_195401.jpg" target="_blank" rel="noopener">
+            <img src="assets/moon-tests/Moon/20261202_195401.jpg" alt="Moon projected over multiple material samples" loading="lazy" decoding="async" />
+          </a>
+          <figcaption>Comparing surfaces</figcaption>
+        </figure>
+      </div>
+      <a class="album-link" href="https://photos.app.goo.gl/eukRnZxBr5qnQWUW9" target="_blank" rel="noopener">See the full test album ↗</a>
+      <p class="update-outlook">Verdict: a viable strategy worth scaling up. The material and projector choices are still being tested before the final decision.</p>
+    </section>
     <section class="lab-notes">
       <h2>🧪 LAB NOTES & CHAOS</h2>
       <div class="notes-grid" id="labNotes"></div>
       <button class="add-note-btn" id="addNoteBtn">+ ADD DISCOVERY</button>
+    </section>
+    <section class="games-zone">
+      <h2>🎮 MOON TRAINING GAMES</h2>
+      <p class="games-intro">Practice your inflatable skills with these totally serious training exercises.</p>
+      <div class="games-grid">
+        <div class="game-card" id="moonCatchGame">
+          <h3>🌕 MOON CATCH</h3>
+          <p>Catch falling moons before they escape!</p>
+          <div class="game-area" id="moonCatchArea">
+            <div class="game-score">Score: <span id="catchScore">0</span></div>
+            <button class="game-start-btn" id="catchStartBtn">START CATCHING</button>
+          </div>
+        </div>
+        <div class="game-card" id="materialMemoryGame">
+          <h3>🎨 MATERIAL MEMORY</h3>
+          <p>Match the inflatable materials!</p>
+          <div class="game-area" id="memoryGameArea">
+            <div class="game-score">Matches: <span id="memoryScore">0/6</span></div>
+            <button class="game-start-btn" id="memoryStartBtn">START GAME</button>
+            <div class="memory-grid" id="memoryGrid"></div>
+          </div>
+        </div>
+        <div class="game-card" id="pressureGame">
+          <h3>💨 PRESSURE PANIC</h3>
+          <p>Keep the moon inflated at the perfect pressure!</p>
+          <div class="game-area" id="pressureGameArea">
+            <div class="pressure-display">
+              <div class="pressure-bar-container">
+                <div class="pressure-target-zone"></div>
+                <div class="pressure-bar" id="pressureBar"></div>
+              </div>
+              <div class="pressure-label">Pressure: <span id="pressureValue">50</span>%</div>
+            </div>
+            <div class="game-controls">
+              <button class="pressure-btn" id="inflateBtn">INFLATE ⬆️</button>
+              <button class="pressure-btn" id="deflateBtn">DEFLATE ⬇️</button>
+            </div>
+            <div class="game-score">Time: <span id="pressureTime">0</span>s</div>
+          </div>
+        </div>
+      </div>
     </section>
     <section class="stats-dashboard">
       <h2>📊 HEIST STATISTICS</h2>

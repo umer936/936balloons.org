@@ -272,6 +272,117 @@ h2 {
   font-size: 2rem;
   animation: spin 3s linear infinite;
 }
+.projector-update {
+  margin: 4rem auto;
+  padding: 2rem;
+  max-width: 1200px;
+  position: relative;
+  z-index: 10;
+  background: linear-gradient(135deg, rgba(0, 245, 255, 0.08), rgba(123, 44, 191, 0.18));
+  border: 2px solid var(--cyan);
+  border-radius: 30px;
+  box-shadow: 0 0 35px rgba(0, 245, 255, 0.15);
+}
+.update-kicker {
+  color: var(--cyan);
+  font-family: "Space Mono", monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-align: center;
+  margin-bottom: 0.75rem;
+}
+.projector-update h2 {
+  margin-bottom: 1rem;
+}
+.update-intro,
+.test-method,
+.update-outlook {
+  max-width: 850px;
+  margin: 0 auto 2rem;
+  color: #ddd;
+  text-align: center;
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+.update-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+.result-card {
+  padding: 1.5rem;
+  border: 2px solid var(--purple);
+  border-radius: 20px;
+  background: rgba(13, 2, 33, 0.65);
+}
+.result-label {
+  display: block;
+  color: var(--yellow);
+  font-family: "Space Mono", monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.75rem;
+}
+.result-card p {
+  color: #eee;
+  line-height: 1.6;
+}
+.test-method {
+  margin-bottom: 1.5rem;
+}
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.test-photo {
+  overflow: hidden;
+  border: 2px solid rgba(0, 245, 255, 0.7);
+  border-radius: 16px;
+  background: rgba(13, 2, 33, 0.8);
+}
+.test-photo a {
+  display: block;
+}
+.test-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.test-photo a:hover img,
+.test-photo a:focus-visible img {
+  transform: scale(1.05);
+}
+.test-photo figcaption {
+  padding: 0.75rem 1rem;
+  color: var(--cyan);
+  font-family: "Space Mono", monospace;
+  font-size: 0.8rem;
+}
+.album-link {
+  display: table;
+  margin: 1.5rem auto;
+  padding: 0.8rem 1.4rem;
+  border: 2px solid var(--yellow);
+  border-radius: 50px;
+  color: var(--yellow);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.album-link:hover,
+.album-link:focus-visible {
+  background: var(--yellow);
+  color: var(--dark);
+}
+.update-outlook {
+  margin-bottom: 0;
+}
 .notes-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -451,6 +562,175 @@ footer p {
     transform: rotate(360deg);
   }
 }
+.games-zone {
+  margin: 4rem auto;
+  padding: 0 2rem;
+  max-width: 1200px;
+  position: relative;
+  z-index: 10;
+}
+.games-intro {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--yellow);
+  margin-bottom: 2rem;
+}
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+.game-card {
+  background: linear-gradient(135deg, rgba(255, 0, 110, 0.15), rgba(58, 134, 255, 0.15));
+  border: 3px solid var(--cyan);
+  border-radius: 25px;
+  padding: 2rem;
+  text-align: center;
+}
+.game-card h3 {
+  font-size: 1.5rem;
+  color: var(--yellow);
+  margin-bottom: 0.5rem;
+}
+.game-card p {
+  color: #ddd;
+  margin-bottom: 1.5rem;
+}
+.game-area {
+  background: rgba(13, 2, 33, 0.6);
+  border-radius: 15px;
+  padding: 1.5rem;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+.game-score {
+  font-size: 1.2rem;
+  color: var(--cyan);
+  font-weight: 700;
+}
+.game-start-btn {
+  background: linear-gradient(135deg, var(--pink), var(--orange));
+  color: #fff;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-family: "Fredoka", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(255, 0, 110, 0.4);
+}
+.game-start-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px rgba(255, 0, 110, 0.6);
+}
+.falling-moon {
+  position: absolute;
+  font-size: 2rem;
+  cursor: pointer;
+  animation: fall linear;
+  user-select: none;
+}
+@keyframes fall {
+  from { top: -50px; }
+  to { top: 100%; }
+}
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.memory-card {
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, var(--purple), var(--blue));
+  border: 2px solid var(--cyan);
+  border-radius: 10px;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.memory-card:hover {
+  transform: scale(1.05);
+}
+.memory-card.flipped {
+  background: linear-gradient(135deg, var(--pink), var(--orange));
+}
+.memory-card.matched {
+  background: linear-gradient(135deg, var(--lime), var(--cyan));
+  cursor: default;
+}
+.pressure-display {
+  width: 100%;
+}
+.pressure-bar-container {
+  position: relative;
+  width: 100%;
+  height: 30px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+.pressure-target-zone {
+  position: absolute;
+  left: 40%;
+  width: 20%;
+  height: 100%;
+  background: rgba(183, 255, 0, 0.3);
+  border-left: 2px dashed var(--lime);
+  border-right: 2px dashed var(--lime);
+}
+.pressure-bar {
+  height: 100%;
+  width: 50%;
+  background: linear-gradient(90deg, var(--blue), var(--pink), var(--orange));
+  transition: width 0.1s ease, background 0.3s ease;
+  border-radius: 15px;
+}
+.pressure-bar.danger {
+  background: linear-gradient(90deg, var(--pink), var(--orange)) !important;
+}
+.pressure-bar.perfect {
+  background: linear-gradient(90deg, var(--lime), var(--cyan)) !important;
+}
+.pressure-label {
+  color: var(--yellow);
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+.game-controls {
+  display: flex;
+  gap: 1rem;
+}
+.pressure-btn {
+  background: linear-gradient(135deg, var(--blue), var(--purple));
+  color: #fff;
+  border: 2px solid var(--cyan);
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  font-family: "Fredoka", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.pressure-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px var(--cyan);
+}
+.pressure-btn:active {
+  transform: scale(0.95);
+}
+
 @media (max-width: 768px) {
   .villain-badge {
     top: 1rem;
@@ -459,6 +739,13 @@ footer p {
   }
   .badge-text {
     font-size: 0.7rem;
+  }
+  .projector-update {
+    margin: 3rem 1rem;
+    padding: 1.25rem;
+  }
+  .photo-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   }
   .hero {
     padding: 6rem 1rem 2rem;
