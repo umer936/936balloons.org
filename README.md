@@ -10,7 +10,7 @@ Everyone says this sounds like Despicable Me. They're right. I'm embracing it.
   - Phase 1: Build 20-inch prototype
   - Phase 2: Test ALL the materials (nylon, vinyl, ripstop, etc)
   - Phase 3: Deploy the 200-inch moon
-- **December 2026 Field Notes** covering reflective-material and projector tests, with selected photos and a link to the full album
+- **December 2026 Field Notes** covering reflective-material and projector tests, with selected photos
 - **Lab Notes & Chaos** - Interactive notes about failed tests, escaped moons, and cats attacking prototypes
 - **Heist Statistics** - Live counters for prototypes built, glorious failures, materials tested, and days until Christmas
 - **Future Heists** - Maybe creatures, tunnels, or other inflatables next?

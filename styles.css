@@ -350,8 +350,8 @@ h2 {
 .test-photo img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
   transition: transform 0.3s ease;
 }
 .test-photo a:hover img,
@@ -364,24 +364,8 @@ h2 {
   font-family: "Space Mono", monospace;
   font-size: 0.8rem;
 }
-.album-link {
-  display: table;
-  margin: 1.5rem auto;
-  padding: 0.8rem 1.4rem;
-  border: 2px solid var(--yellow);
-  border-radius: 50px;
-  color: var(--yellow);
-  font-weight: 700;
-  text-decoration: none;
-  transition: background 0.2s ease, color 0.2s ease;
-}
-.album-link:hover,
-.album-link:focus-visible {
-  background: var(--yellow);
-  color: var(--dark);
-}
 .update-outlook {
-  margin-bottom: 0;
+  margin: 1.5rem auto 0;
 }
 .notes-grid {
   display: grid;
